@@ -6,6 +6,10 @@ describe('calculerFrais', () => {
     expect(calculerFrais(30)).toBe(4.9)
   })
 
+  it('facture encore 4,90 € à 49,99 €', () => {
+    expect(calculerFrais(49.99)).toBe(4.9)
+  })
+
   it('offre la livraison à partir de 50 €', () => {
     expect(calculerFrais(50)).toBe(0)
     expect(calculerFrais(120)).toBe(0)
